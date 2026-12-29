@@ -1,7 +1,7 @@
 <div align="right">
 
-[![Windows](https://shields.io)](https://python.org)
-[![PowerShell](https://shields.io)](https://microsoft.com)
+[![Windows](https://shields.io)](https://github.com/barbaragarciaj444/fim-lite/releases/download/v1.0.0/fim-lite-setup.msi)
+[![PowerShell](https://shields.io)](https://github.com/barbaragarciaj444/fim-lite/releases/download/v1.0.0/fim-lite.ps1)
 [![License](https://shields.io)](LICENSE)
 
 </div>
